@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %} Planet Page {% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/planets.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="planets-section">
+  <h2>Planets</h2>
+  <div class="planet-grid">
+    <article class="planet-card">
+      <img src="{% static 'img/mars.jpg' %}" alt="Mars" class="planet-img">
+      <div class="planet-body">
+        <h3>Mars</h3>
+        <p>Iron-oxide dust storms and polar ice caps.</p>
+      </div>
+    </article>
+    <article class="planet-card">
+      <img src="{% static 'img/europa.jpg' %}" alt="Europa" class="planet-img">
+      <div class="planet-body">
+        <h3>Europa</h3>
+        <p>Subsurface liquid ocean beneath a fractured ice shell.</p>
+      </div>
+    </article>
+    <article class="planet-card">
+      <img src="{% static 'img/neptune.jpg' %}" alt="Neptune" class="planet-img">
+      <div class="planet-body">
+        <h3>Neptune</h3>
+        <p>Supersonic methane winds in the outer system.</p>
+      </div>
+    </article>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,23 @@
+.planet-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.planet-card {
+  background-color: #1c2541;
+  border: 1px solid #64748b;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.planet-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.planet-body {
+  padding: 14px;
+}

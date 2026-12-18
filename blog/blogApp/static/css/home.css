@@ -1,0 +1,17 @@
+.intro {
+  background-color: #1c2541;
+  border: 1px solid #3a506b;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.intro-text {
+  padding: 20px 24px;
+}
+
+.intro-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}

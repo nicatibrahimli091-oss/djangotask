@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %} Missions Page {% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/missions.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="mission-panel">
+  <h2>Missions</h2>
+  <img src="{% static 'img/mission-banner.jpg' %}" alt="sekil" class="mission-img">
+  <article class="mission-entry">
+    <h3>Ares-IV</h3>
+    <p><strong>Destination:</strong> <span class="destination">Jezero Crater</span></p>
+    <p><strong>Objective:</strong> Drill core samples near ancient delta sediments.</p>
+  </article>
+  <article class="mission-entry">
+    <h3>Glacier-2</h3>
+    <p><strong>Destination:</strong> <span class="destination">Europa Orbit</span></p>
+    <p><strong>Objective:</strong> Map ice thickness with dual-band radar.</p>
+  </article>
+  <article class="mission-entry">
+    <h3>Helios-Scout</h3>
+    <p><strong>Destination:</strong> <span class="destination">Kuiper Belt</span></p>
+    <p><strong>Objective:</strong> Track long-period icy bodies using laser telemetry.</p>
+  </article>
+</section>
+{% endblock %}
